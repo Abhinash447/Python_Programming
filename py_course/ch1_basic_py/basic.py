@@ -1,7 +1,12 @@
-import pyjokes
+num = 10
+num += 10
+print("num:", num)
 
-joke = pyjokes.get_joke()
+num -= 10
+print("num: ", num)
 
-# this print a random joke
-print("printing jokes ...")
-print(joke)
+num *= 5
+print("num: ", num)
+
+num //= 10
+print("num: ", num)

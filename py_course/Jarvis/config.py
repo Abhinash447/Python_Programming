@@ -1,0 +1,2 @@
+NEWS_API_KEY = "f92fa95d68b349d58f44982b3249df4e"
+WAKE_WORD = "jarvis"
